@@ -10,5 +10,5 @@ In this project we investigate an ability that lies at the heart of cognition: t
 ***
 ## Links
 * **Materials, Protocols, and Documentation**: <a href="https://osf.io/kqu9v/" target="_blank">MB3-OSF</a>
-* **Data and code**: <a href="https://github.com/manybabies/mb3-rules" target="_blank">MB3-GitHub</a>
+* **Data and code**: <a href="https://github.com/manybabies/mb3-analysis-public/" target="_blank">MB3-GitHub</a>
 * **Slack**: <a href="{{ site.data.global.link.slack-invite }}" target="_blank">MB workspace</a> (*join the #mb3-general channel*)
