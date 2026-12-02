@@ -13,7 +13,7 @@ Thinking about a Master's or PhD in Europe? Join the ManyBabies Teaching, Traini
 
 Faculty from several European universities will share their experience and views on what to look for when applying and choosing a Master's program or PhD supervisor, how to prepare, and how to move from a Master's to a PhD. The session is an informal, moderated discussion with time for your questions.
 
-Where: Zoom (link to follow after registration) <br>
+Where: Zoom (link to follow after registration) <br> 
 Format: A one-hour shared conversation with faculty and students, covering both Master's and PhD perspectives
 
 All are welcome, and no preparation is needed.
