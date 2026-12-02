@@ -6,8 +6,31 @@ title: Events
 
 >Upcoming
 
+#### December 17, 2026 - 9:00-10:00 CEST *([time converter](https://www.worldtimebuddy.com/?qm=1&lid=5368361,4887398,5128581,100,2643743,2759794,1261481,1850147,2147714,6077243&h=100&date=2026-12-2&sln=8-9&hf=0))*
+### Beyond the Fit #2: Graduate Programs in Europe
+
+Thinking about a Master's or PhD in Europe? Join the ManyBabies Teaching, Training, and Open Science (TTOS) Committee for the second session of our Beyond the Fit webinar series. This time we focus on Europe.
+
+Faculty from several European universities will share their experience and views on what to look for when applying and choosing a Master's program or PhD supervisor, how to prepare, and how to move from a Master's to a PhD. The session is an informal, moderated discussion with time for your questions.
+
+Where: Zoom (link to follow after registration)
+Format: A one-hour shared conversation with faculty and students, covering both Master's and PhD perspectives
+
+All are welcome, and no preparation is needed.
+
+### <a href="https://airtable.com/appRoqMKzcK3NsXt4/paggHE6AbYdukriln/form" target="_blank">REGISTER NOW</a>
+
+##### <a target="_blank" href="https://calendar.google.com/calendar/u/0/r/eventedit/copy/NHJxcjNqdXZsNWprdHBkZzhqOXRiM29ocWEgY185OGE5YzRmYTA3YmVhNjNiYmMzZmUxYzg4NjU4NzhlMDE4MTQ3MTU1ZDA2ZjcyNTVmYTY2OGM5MjZjNTZlYjYxQGc"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>
+
+<br>
+
+***
+
+
+>Past Events
+
 #### November 10, 2026 - 18:30-19:30 UTC *([time converter](https://www.worldtimebuddy.com/?qm=1&lid=5368361,4887398,5128581,100,2643743,2759794,1261481,1850147,2147714,6077243&h=100&date=2026-11-10&sln=18.5-19.5&hf=0))*
-### Beyond Research Fit: Choosing the Right Graduate School Environment
+### Beyond the Fit #1: Choosing the Right Graduate School Environment
 
 Choosing a graduate program is about more than finding a match for your research interests. How can prospective students identify a supportive research environment, understand different mentorship styles, and find a program that aligns with their academic and professional goals?
 
@@ -18,15 +41,9 @@ Join us for an informal conversation with faculty members from U.S. universities
 * Adriana Weisleder, *Northwestern University*
 * Fan Yang, *University of Chicago*
 
-### <a href="https://airtable.com/appRoqMKzcK3NsXt4/pagdSr60UAqPzphNW/form" target="_blank">REGISTER NOW</a>
-
-##### <a target="_blank" href="https://calendar.google.com/calendar/u/0/r/eventedit/copy/NW9zMnZlMG1oZ2FhbjZtdTN0cjdoZzd1ZnMgY185OGE5YzRmYTA3YmVhNjNiYmMzZmUxYzg4NjU4NzhlMDE4MTQ3MTU1ZDA2ZjcyNTVmYTY2OGM5MjZjNTZlYjYxQGc"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>
-
 <br>
 
 ***
-
->Past Events
 
 #### October 6-8, 2026 
 ### 2026 Big Team Science Conference
