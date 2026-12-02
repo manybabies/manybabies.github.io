@@ -41,6 +41,8 @@ Join us for an informal conversation with faculty members from U.S. universities
 * Adriana Weisleder, *Northwestern University*
 * Fan Yang, *University of Chicago*
 
+> Email [contact@manybabies.org](mailto:contact@manybabies.org) for access to view the recording (please include "Beyond the Fit #1 recording" in the subject line.
+
 <br>
 
 ***
