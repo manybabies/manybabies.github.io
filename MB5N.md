@@ -8,4 +8,4 @@ subtitle: Naturalistic Interactions
 
 ***
 ## Links
-* **Slack group**: <a href="{{ site.data.global.link.slack-invite }}" target="_blank">MB workspace</a> (*join the #mb5-naturalistic channel*)
+* **Slack group**: <a href="{{ site.data.global.link.slack-invite }}" target="_blank">MB workspace</a> (*join the #mb5-naturalistic channel*) 
