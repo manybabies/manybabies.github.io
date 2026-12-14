@@ -19,7 +19,7 @@
     "leads": [],
     "contributors": null,
     "logoPath": "/assets/img/connect-logo.png",
-    "contact": "<a href=\"mailto:\"></a>",
+    "contact": "<a href=\"mailto:connect-contact@manybabies.org\">connect-contact@manybabies.org</a>",
     "slack": null,
     "color": null
   },
@@ -1408,9 +1408,9 @@
         "site": "https://umanitoba.ca/arts/melanie-soderstrom"
       }
     ],
-    "contributors": "https://airtable.com/appRoqMKzcK3NsXt4/shrKAwM5J2mnu3KPo",
+    "contributors": "https://airtable.com/embed/appRoqMKzcK3NsXt4/shrKAwM5J2mnu3KPo?viewControls=on",
     "logoPath": "/assets/img/mb5-spinoff.png",
-    "contact": "<a href=\"mailto:jkosie@asu.edu\">Jessica E. Kosie</a>",
+    "contact": "<a href=\"mailto:mb5n@manybabies.org\">mb5n@manybabies.org</a>",
     "slack": "**_[#mb5n-naturalistic](https://manybabies.slack.com/archives/C08KDPGJ55M)_**",
     "color": "#B0437F"
   },
@@ -1736,7 +1736,7 @@
     "leads": [],
     "contributors": null,
     "logoPath": "/assets/img/manymanys-logo.png",
-    "contact": "<a href=\"mailto:\"></a>",
+    "contact": "<a href=\"mailto:themanymanys1@gmail.com\">themanymanys1@gmail.com</a>",
     "slack": null,
     "color": null
   },
