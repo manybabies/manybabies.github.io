@@ -1380,6 +1380,13 @@
     "paper": null,
     "leads": [
       {
+        "name": "Sana Fekrazad",
+        "orcid": null,
+        "institution": "University of Manitoba",
+        "email": "fekrazas@myumanitoba.ca",
+        "site": "https://babylanguagelab.org/lab-staff/"
+      },
+      {
         "name": "Jessica E. Kosie",
         "orcid": "https://orcid.org/0000-0002-2390-0963",
         "institution": "Arizona State University",
@@ -1392,13 +1399,6 @@
         "institution": "Smith College",
         "email": "bmcmillan@smith.edu",
         "site": "smith.edu/academics/faculty/brianna-mcmillan"
-      },
-      {
-        "name": "Sana Fekrazad",
-        "orcid": null,
-        "institution": "University of Manitoba",
-        "email": "fekrazas@myumanitoba.ca",
-        "site": "https://babylanguagelab.org/lab-staff/"
       },
       {
         "name": "Melanie Soderstrom",
@@ -1711,7 +1711,7 @@
     "leads": [],
     "contributors": null,
     "logoPath": "/assets/img/avatar-icon-2022.png",
-    "contact": "<a href=\"mailto:\"></a>",
+    "contact": "<a href=\"mailto:contact@manybabies.org\">contact@manybabies.org</a>",
     "listservSub": "https://mailman.stanford.edu/mailman/listinfo/manybabies",
     "slack": "**[MB Slack workspace](https://join.slack.com/t/manybabies/shared_invite/zt-3hv85sl5d-JWzJYourJw8kCttK46l~kw)**\n**_[#general](https://manybabies.slack.com/archives/C4QDCQ4D6)_**\n**_[#random](https://manybabies.slack.com/archives/C4RR4JADV)_**\n**_[#recruitment](https://manybabies.slack.com/archives/C05DKDZHXL3)_**",
     "color": null
