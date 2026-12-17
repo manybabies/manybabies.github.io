@@ -5,19 +5,18 @@ title: projects
 
 <section> 
 
-<div class="box-overview" style="background-color: #EAEAEA; width:100%; box-shadow: -10px 10px #036C9A; margin-bottom:20px; padding:30px;">
+<div class="box-overview" style="background-color: #EAEAEA; width:100%; box-shadow: -10px 10px #036C9A; margin-bottom:20px; padding:20px;">
 <p align="center" style="margin-bottom:0em; margin-top:0em;">The broader goals of <b>ManyBabies</b> come together through collaborative projects. They can be <b><i>Main Projects</i></b>, <b><i>Spin-off Projects</i></b>, or <b><i>Secondary Analyses</i></b>.</p>
 
 <div class="container">
 <div class="row">
 <div class="col-sm-2" align="center"></div>
 <div class="col-sm-2" align="center">
-<br>
-<img src="/assets/img/mainprojects.png" alt="spin-off pinwheel icon" width="60" height="60">
+<img src="/assets/img/mainprojects.png" alt="spin-off pinwheel icon" width="60" height="60" style="margin-top:15px;">
 </div>
 <div class="col-sm-8">
 <details>
-<summary style="margin-top:1.7em; font-size:1.2em"><b>Main Projects</b></summary>
+<summary style="margin-top:1.2em; font-size:1.2em"><b>Main Projects</b></summary>
 <i>Address a question about infant development of key theoretical or methodological interest; main empirical projects are numbered sequentially (e.g., MB1, MB2)</i>
 </details>
 </div>
@@ -26,12 +25,11 @@ title: projects
 <div class="row">
 <div class="col-sm-2" align="center"></div>
 <div class="col-sm-2" align="center">
-<br>
-<img src="/assets/img/spinoff_icon.png" alt="spin-off pinwheel icon" width="60" height="60">
+<img src="/assets/img/spinoff_icon.png" alt="spin-off pinwheel icon" width="60" height="60" style="margin-top:15px;">
 </div>
 <div class="col-sm-8">
 <details>
-<summary style="margin-top:1.7em; font-size:1.2em"><b>Spin-off Projects</b></summary>
+<summary style="margin-top:1.2em; font-size:1.2em"><b>Spin-off Projects</b></summary>
 <i>Build on the methods or data from the main projects, e.g., extending the study to a different population of infants (e.g., bilinguals; MB1B) or follow-up data collection (e.g., longitudinal correlation with CDIs; MB1L); identified with a letter following the main project abbreviation</i>
 </details>
 </div>
@@ -40,12 +38,11 @@ title: projects
 <div class="row">
 <div class="col-sm-2" align="center"></div>
 <div class="col-sm-2" align="center">
-<br>
-<img src="/assets/img/analysis.png" alt="analysis" width="60" height="60">
+<img src="/assets/img/analysis.png" alt="analysis" width="60" height="60" style="margin-top:15px;">
 </div>
 <div class="col-sm-8">
 <details>
-<summary style="margin-top:1.7em; font-size:1.2em"><b>Secondary Analyses</b></summary>
+<summary style="margin-top:1.2em; font-size:1.2em"><b>Secondary Analyses</b></summary>
 <i>Conducted on publicly-available ManyBabies data; in some cases, may include additional data not collected as part of MB (e.g., if an individual lab investigates relationships between their lab’s MB data and other data collected by their lab)</i>
 </details>
 </div>
