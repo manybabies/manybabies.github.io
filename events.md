@@ -6,6 +6,23 @@ title: Events
 
 >Upcoming
 
+* more events coming soon!
+
+<!--
+#### December 17, 2026 - 9:00-10:00 CEST *([time converter](https://www.worldtimebuddy.com/?qm=1&lid=5368361,4887398,5128581,100,2643743,2759794,1261481,1850147,2147714,6077243&h=100&date=2026-12-2&sln=8-9&hf=0))*
+### Beyond the Fit #2: Graduate Programs in Europe
+
+Blurb
+
+### <a href="https://airtable.com/appRoqMKzcK3NsXt4/paggHE6AbYdukriln/form" target="_blank">REGISTER NOW</a>
+
+##### <a target="_blank" href="https://calendar.google.com/calendar/u/0/r/eventedit/copy/NHJxcjNqdXZsNWprdHBkZzhqOXRiM29ocWEgY185OGE5YzRmYTA3YmVhNjNiYmMzZmUxYzg4NjU4NzhlMDE4MTQ3MTU1ZDA2ZjcyNTVmYTY2OGM5MjZjNTZlYjYxQGc"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>
+-->
+
+***
+
+>Past Events
+
 #### December 17, 2026 - 9:00-10:00 CEST *([time converter](https://www.worldtimebuddy.com/?qm=1&lid=5368361,4887398,5128581,100,2643743,2759794,1261481,1850147,2147714,6077243&h=100&date=2026-12-2&sln=8-9&hf=0))*
 ### Beyond the Fit #2: Graduate Programs in Europe
 
@@ -13,21 +30,20 @@ Thinking about a Master's or PhD in Europe? Join the ManyBabies Teaching, Traini
 
 Faculty from several European universities will share their experience and views on what to look for when applying and choosing a Master's program or PhD supervisor, how to prepare, and how to move from a Master's to a PhD. The session is an informal, moderated discussion with time for your questions.
 
-Where: Zoom (link to follow after registration) <br>
 Format: A one-hour shared conversation with faculty and students, covering both Master's and PhD perspectives
 
-All are welcome, and no preparation is needed.
+##### DISCUSSANTS:
+* Dr. Natalie Christner, *LMU Munich*
+* Dr. Lousia Kulke, *University of Bremen*
+* David Sachs, *LMU Munich*
+* Viviana Vumbaca, *ManyBabies TTOS Committee*
 
-### <a href="https://airtable.com/appRoqMKzcK3NsXt4/paggHE6AbYdukriln/form" target="_blank">REGISTER NOW</a>
-
-##### <a target="_blank" href="https://calendar.google.com/calendar/u/0/r/eventedit/copy/NHJxcjNqdXZsNWprdHBkZzhqOXRiM29ocWEgY185OGE5YzRmYTA3YmVhNjNiYmMzZmUxYzg4NjU4NzhlMDE4MTQ3MTU1ZDA2ZjcyNTVmYTY2OGM5MjZjNTZlYjYxQGc"><img border="0" src="https://calendar.google.com/calendar/images/ext/gc_button1_en.gif" alt="Google Calendar"></a>
+> Email [contact@manybabies.org](mailto:contact@manybabies.org) for access to view the recording (please include "Beyond the Fit #2 recording" in the subject line).
 
 <br>
 
+
 ***
-
-
->Past Events
 
 #### November 10, 2026 - 18:30-19:30 UTC *([time converter](https://www.worldtimebuddy.com/?qm=1&lid=5368361,4887398,5128581,100,2643743,2759794,1261481,1850147,2147714,6077243&h=100&date=2026-11-10&sln=18.5-19.5&hf=0))*
 ### Beyond the Fit #1: Choosing the Right Graduate School Environment
