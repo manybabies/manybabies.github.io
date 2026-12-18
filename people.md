@@ -4,17 +4,21 @@ title: People
 ---
 
 
-**ManyBabies** is all about our amazing network of researchers from around the world. The **MB Contributor Dashboard** displays the geographical distribution of our contributors. It is an easy way to browse contributors by region, study, or institution and to get a sense of the MB Consortium's diversity and reach.
 
-<div class="box-overview" style="background-color: #EAEAEA; width:75%; box-shadow: -10px 10px #036C9A; margin-bottom:50px; padding:10px;">
-  <div class="row justify-content-around">
-    <div class="col-lg-3" align="center">
-      <img src="/assets/img/pin.png" width="100" style="filter: drop-shadow(-5px 5px 3px #7F7F7F);margin-left:20px">
+
+<div class="box-overview" style="background-color: #EAEAEA; width:95%; box-shadow: -10px 10px #036C9A; margin-bottom:20px; padding:20px;" align="center">
+
+  <p align="center" style="margin-bottom:1em; margin-top:0em;"><b>ManyBabies</b> is all about our amazing network of researchers from around the world. The <b>MB Contributor Dashboard</b> displays the geographical distribution of our contributors. It is an easy way to browse contributors by region, study, or institution and to get a sense of the MB Consortium's diversity and reach.</p>
+  
+  <div class="row justify-content-around" style="width:75%;">
+    <div class="col-sm-5" align="right">
+      <a href="{{site.baseurl}}/dashboard/" target="_blank"><img src="/assets/img/dashboard.png" style="filter: drop-shadow(-5px 5px 3px #7F7F7F); margin-left:20px; border-radius:20%;"></a>
     </div>
-    <div class="col-lg-9" align="left">
-      <h2 style="text-align:center; color: #9AD176; margin-top:35px;"><a href="{{site.baseurl}}/dashboard/" target="_blank">VIEW THE DASHBOARD</a></h2>
+    <div class="col-sm-7" align="left">
+      <h2 style="text-align:center; color: #9AD176; margin-top:10px;"><a href="{{site.baseurl}}/dashboard/" target="_blank">VIEW THE DASHBOARD</a></h2>
     </div>
   </div>
+  
 </div>
 
 
@@ -54,7 +58,7 @@ title: People
   <div class="container">
     <div class="row">
       <div class="col-sm-3 col-xs-6" align="center">
-        <img src="/assets/img/HeidiBaumgartner.png" alt="Heidi Baumgartner" width="100" height="100">
+        <img src="/assets/img/headshots/HeidiBaumgartner.png" alt="Heidi Baumgartner" width="100" height="100">
       </div>
       <div class="col-sm-9">
         <h4><a href="https://profiles.stanford.edu/heidi-baumgartner" target="_blank">Heidi Baumgartner</a> [2021 - ] <a href="mailto:heidib@manybabies.org">[email]</a></h4> 
