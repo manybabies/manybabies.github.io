@@ -3,7 +3,7 @@ layout: page
 title: projects
 ---
 
-<section> 
+<section>
 
 <div class="box-overview" style="background-color: #EAEAEA; width:100%; box-shadow: -10px 10px #036C9A; margin-bottom:20px; padding:20px;">
 <p align="center" style="margin-bottom:0em; margin-top:0em;">The broader goals of <b>ManyBabies</b> come together through collaborative projects. They can be <b><i>Main Projects</i></b>, <b><i>Spin-off Projects</i></b>, or <b><i>Secondary Analyses</i></b>.</p>
