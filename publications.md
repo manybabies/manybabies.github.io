@@ -14,5 +14,6 @@ layout: page
 > Note: asterisks indicate co-first authors
 
 ***
-
-<iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrWJiUIR2XPD99Cd?viewControls=on" frameborder="0" onmousewheel="" width="100%" height="700" style="background: transparent; border: 1px solid #ccc;"></iframe>
+<div class="box-contribs" style="box-shadow: -5px 5px #036C9A;">
+  <iframe class="airtable-embed" src="https://airtable.com/embed/appRoqMKzcK3NsXt4/shrWJiUIR2XPD99Cd?viewControls=on" frameborder="0" onmousewheel="" width="100%" height="700" style="background: transparent; border: 1px solid #ccc;"></iframe>
+</div>

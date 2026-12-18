@@ -132,7 +132,7 @@ All MB contributors are expected to abide by our [**Code of Conduct**]({{site.ba
 ***
 ## Roles
 
-### ManyBabies contributors come from 50+ nations on 6 continents (View the <a href="{{site.baseurl}}/dashboard/" target="_blank">MB Contributor Dashboard</a>) 
+### ManyBabies contributors come from 70+ nations on 6 continents (View the <a href="{{site.baseurl}}/dashboard/" target="_blank">MB Contributor Dashboard</a>) 
 
 #### Contributors can serve as:
 * <b>Governing Board Members:</b> <i>Responsible for governance decisions, including decisions about funding, new projects, and other project-wide concerns (see current members [**here**]({{site.baseurl}}/people/))</i>
@@ -149,7 +149,7 @@ All MB contributors are expected to abide by our [**Code of Conduct**]({{site.ba
 
 ## Funding
 **ManyBabies** gratefully acknowledges funding from:
-* [***Social Sciences and Humanities Research Council of Canada***](https://www.sshrc-crsh.gc.ca/), through a [**Partnership Development Grant**](https://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/partnership_development_grants-subventions_partenariat_developpement-eng.aspx) (Application materials available [here](https://osf.io/xavnd/))
+* [***Social Sciences and Humanities Research Council of Canada***](https://www.sshrc-crsh.gc.ca/), through a [**Partnership Development Grant**](https://www.sshrc-crsh.gc.ca/funding-financement/programs-programmes/partnership_development_grants-subventions_partenariat_developpement-eng.aspx) (Application materials available [here](https://osf.io/xavnd/)) and a [**Partnership Grant**](https://sshrc-crsh.canada.ca/en/funding/opportunities/partnership-grants.aspx) (Go to the [**CONNECT Partnership website**](https://connect-btss.github.io/))
 * [***Association for Psychological Science***](https://www.psychologicalscience.org), through a grant from the [***Laura and John Arnold Foundation***](http://www.laaf.org/ljaf) [[MB1]]({{site.baseurl}}/MB1/)
 * [***Jacobs Foundation***](https://jacobsfoundation.org) [[MB1-Africa]]({{site.baseurl}}/MB1A/)
 * [***Deutsche Forschungsgemeinschaft***](https://www.dfg.de/en/index.jsp) [[MB2]]({{site.baseurl}}/MB2/)
