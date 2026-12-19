@@ -4,8 +4,6 @@ title: People
 ---
 
 
-
-
 <div class="box-overview" style="background-color: #EAEAEA; width:95%; box-shadow: -10px 10px #036C9A; margin-bottom:20px; padding:20px;" align="center">
 
   <p align="center" style="margin-bottom:1em; margin-top:0em;"><b>ManyBabies</b> is all about our amazing network of researchers from around the world. The <b>MB Contributor Dashboard</b> displays the geographical distribution of our contributors. It is an easy way to browse contributors by region, study, or institution and to get a sense of the MB Consortium's diversity and reach.</p>
